@@ -1,4 +1,3 @@
-
 function memoryGame(arr) {
 
     let sequence = arr.shift().split(' ');
