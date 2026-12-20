@@ -1,4 +1,3 @@
-
 function worldTour(arr) {
 
     let stops = arr.shift();
