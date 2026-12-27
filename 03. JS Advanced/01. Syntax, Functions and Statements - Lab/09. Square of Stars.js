@@ -14,7 +14,7 @@ function squareOfStars(n) {
 
     }
 }
-// squareOfStars(1);
+squareOfStars(1);
 squareOfStars(2);
-// squareOfStars(5);
-// squareOfStars(7);
+squareOfStars(5);
+squareOfStars(7);
